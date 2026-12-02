@@ -31,6 +31,10 @@ def fetch_counts_of_values(values):
   return arr
 
 def main():
+  if len(sys.argv) < 3:
+    print("Filename or part no. is missing, example command: python 1.py 1.ex p1")
+    return
+
   # Keep a part 1/2 tracker
   p1 = True if sys.argv[2] == "p1" else False
 
